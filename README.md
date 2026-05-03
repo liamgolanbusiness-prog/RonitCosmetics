@@ -1,6 +1,6 @@
-# רונית קוסמטיקס — Ronit Cosmetics
+# רונית קוסמטיקס — Ronit Cosmetics (Ashdod)
 
-Mobile-first, RTL Hebrew website for **רונית קוסמטיקס** — an advanced paramedical cosmetics center in Atlit (עתלית).
+Mobile-first, RTL Hebrew website for **רונית קוסמטיקס** — a boutique cosmetics clinic in Ashdod, run by certified cosmetician **Ronit Lisha** (26 years experience).
 
 ## Highlights
 
@@ -18,7 +18,6 @@ Mobile-first, RTL Hebrew website for **רונית קוסמטיקס** — an adva
 Open `index.html` in any modern browser, or serve the folder:
 
 ```bash
-# Python
 python -m http.server 8080
 ```
 
@@ -31,6 +30,12 @@ python -m http.server 8080
 
 ## Contact
 
-- Phone: 052-2416436
-- Email: ronitshuky@gmail.com
-- Address: המחתרות 6, עתלית
+- **Phone:** 054-4730827
+- **Email:** ronitlishacosmetics@gmail.com
+- **Address:** יונה סאלק 7, אשדוד (Yona Salk 7, Ashdod)
+- **Hours:** Sun–Thu 11:00–20:00 · Fri 10:00–16:00
+- **Rating:** 8.9/10 (30+ reviews)
+
+## Services
+
+Facial treatments · Permanent makeup · Plasma treatments · Acne treatment · Pigmentation & anti-aging · Eyebrow design · Medical pedicure · Manicure · Waxing · Beauty makeup

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ronitcosmetics.co.il/sitemap.xml
+Sitemap: https://ronitcosmetics-ashdod.co.il/sitemap.xml

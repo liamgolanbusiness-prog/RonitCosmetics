@@ -235,7 +235,7 @@
 טלפון: ${phone}
 מעוניינ/ת בטיפול: ${service}
 ${message ? `\n${message}` : ''}`;
-      const url = `https://wa.me/972522416436?text=${encodeURIComponent(msg)}`;
+      const url = `https://wa.me/972544730827?text=${encodeURIComponent(msg)}`;
       status.textContent = 'מעבירים אותך לווטסאפ…';
       status.style.color = '#f4cfc4';
       window.open(url, '_blank', 'noopener');
